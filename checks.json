@@ -1,0 +1,46 @@
+{
+  "webgl2-available": {
+    "pass": true,
+    "detail": "true"
+  },
+  "01-cover.jpg-ready": {
+    "pass": true,
+    "detail": ""
+  },
+  "01-cover.jpg-size": {
+    "pass": true,
+    "detail": "118035 B"
+  },
+  "02-cockpit.jpg-ready": {
+    "pass": true,
+    "detail": ""
+  },
+  "02-cockpit.jpg-size": {
+    "pass": true,
+    "detail": "98960 B"
+  },
+  "03-board.jpg-ready": {
+    "pass": true,
+    "detail": ""
+  },
+  "03-board.jpg-size": {
+    "pass": true,
+    "detail": "114955 B"
+  },
+  "04-title.jpg-ready": {
+    "pass": true,
+    "detail": ""
+  },
+  "04-title.jpg-size": {
+    "pass": true,
+    "detail": "51579 B"
+  },
+  "record-flown": {
+    "pass": true,
+    "detail": "drops=1 evacuees=12 grade=A 88 fpm=-232 zone=4 crab=8 onRails=5"
+  },
+  "record-scores-consistent": {
+    "pass": true,
+    "detail": "score=3400 (expect 3400) coverFuel=26% coverT=120s coverAltFt=295 coverAglFt=295"
+  }
+}
